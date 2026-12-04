@@ -27,7 +27,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css?v=be39b35">
+  <link rel="stylesheet" href="/styles.css?v=10b0343">
   <script>
     if (window.location.pathname.endsWith("/index.html")) {
       window.history.replaceState(null, "", window.location.pathname.replace(/index\.html$/, ""));
@@ -36,69 +36,98 @@
   <!-- Cloudflare deployment verification 2026-11-11: no visible site change. -->
 </head>
 
-<body>
+<body class="home-page">
+  <a class="home-skip" href="#main-content">Skip to content</a>
   <header class="site-header">
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a href="/" aria-current="page">Home</a>
-      <a href="/articles">Articles</a>
-      <a href="/how-can-you-be-made-right-with-god">Can I be saved?</a>
-      <a href="/contact">Contact</a>
-    </nav>
+    <div class="home-header-inner">
+      <a class="home-brand" href="/">County Seat Reclaimed Watch</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/" aria-current="page">Home</a>
+        <a href="/articles">Articles</a>
+        <a href="/how-can-you-be-made-right-with-god">Can I be saved?</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </div>
   </header>
-  <main class="page">
+  <main class="page" id="main-content">
     <section class="hero" aria-labelledby="site-title">
-      <div class="title-row">
-        <h1 id="site-title">County Seat Reclaimed Watch</h1>
-        <img class="site-logo" src="Logo.jpg" alt="County Seat Reclaimed Watch logo">
+      <div class="home-hero-grid">
+        <div class="home-hero-copy">
+          <p class="eyebrow">Biblical discernment &amp; theological analysis · Jefferson, Ohio</p>
+          <h1 id="site-title">County Seat Reclaimed Watch</h1>
+          <p class="home-lead">Examining the teachings of County Seat Reclaimed Ministries in the light of Scripture.</p>
+          <p class="home-description">Our goal is not to be critical for the sake of it, but to lovingly warn others about teaching we believe is erroneous or contrary to Scripture. Explore our video analyses and written commentary to examine these concerns for yourself.</p>
+          <div class="home-actions">
+            <a class="home-button primary" href="#video-analysis">Watch the analysis</a>
+            <a class="home-button secondary" href="/articles">Read the articles</a>
+          </div>
+        </div>
+        <div class="home-logo-wrap">
+          <img class="site-logo" src="/Logo.jpg" alt="County Seat Reclaimed Watch logo" width="1729" height="910">
+        </div>
       </div>
-      <div class="divider">
-        <p class="tagline">
-          This site is dedicated to examining the teachings of county seat
-          reclaimed ministries in Jefferson, Ohio.
-        </p>
+      <blockquote class="home-scripture">
+        <p>“but test all things. Hold fast to what is good.”</p>
+        <cite>1 Thessalonians 5:21 (BSB)</cite>
+      </blockquote>
+    </section>
+    <section class="home-section" id="video-analysis" aria-labelledby="video-title">
+      <div class="home-section-heading">
+        <p class="eyebrow">Watch &amp; examine</p>
+        <h2 id="video-title">Video analysis</h2>
+        <p>Explore the teachings and our biblical commentary in these two video series.</p>
       </div>
-
-        <div class="divider">
-        <p class="tagline">Our goal is not to be critical for the sake of it, 
-          but to lovingly warn others about the bad and sometimes outright false 
-          teaching that is put forth by
-          this group. Please see the videos below for a more in-depth look at
-          what they believe and teach, along with our biblical analysis and
-          commentary.
-        </p>
-      </div>
-      <div class="divider">
-        <p class="tagline">`but test all things. Hold fast to what is good.` 1 Thessalonians 5:21 (BSB)
-        </p>
+      <div class="home-video-grid">
+        <article class="video-section">
+          <p class="eyebrow">Featured analysis</p>
+          <h3>County Seat Reclaimed Ministries</h3>
+          <p class="home-video-description">An examination of the ministry's teachings alongside Scripture and biblical commentary.</p>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/videoseries?list=PLrX3747NqiL2zkCWtjh9EYu5Aycf4-Gbd" title="County Seat Reclaimed Watch playlist" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <a class="home-text-link" href="https://www.youtube.com/playlist?list=PLrX3747NqiL2zkCWtjh9EYu5Aycf4-Gbd">View playlist on YouTube</a>
+        </article>
+        <article class="video-section">
+          <p class="eyebrow">Further analysis</p>
+          <h3>Erin's Book</h3>
+          <p class="home-video-description">A closer look at the book's teachings through biblical analysis and commentary.</p>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/videoseries?list=PLP8U4q2aOxiw" title="Erin's Book playlist" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <a class="home-text-link" href="https://www.youtube.com/playlist?list=PLP8U4q2aOxiw">View playlist on YouTube</a>
+        </article>
       </div>
     </section>
-
-    <section class="video-section" aria-labelledby="video-title">
-      <div class="section-heading">
-        <p>Featured Analysis</p>
-        <h2 id="video-title">County Seat Reclaimed Ministries</h2>
+    <section class="home-section" aria-labelledby="written-title">
+      <div class="home-section-heading">
+        <p class="eyebrow">Read &amp; reflect</p>
+        <h2 id="written-title">Written analysis</h2>
       </div>
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/videoseries?list=PLrX3747NqiL2zkCWtjh9EYu5Aycf4-Gbd"
-          title="County Seat Reclaimed Watch playlist"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-    </section>
-
-    <section class="video-section" aria-labelledby="erins-book-title">
-      <div class="section-heading">
-        <p>Further Analysis</p>
-        <h2 id="erins-book-title">Erin's Book</h2>
-      </div>
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/videoseries?list=PLP8U4q2aOxiw"
-          title="Erin's Book playlist" loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
+      <article class="home-feature">
+        <p class="eyebrow">Featured article</p>
+        <h3>A Biblical Caution on County Seat Reclaimed Ministries</h3>
+        <p>A Scripture-focused warning about deliverance ministry, subjective spiritual practices, inner-healing frameworks, and the need to test teaching carefully.</p>
+        <div class="home-actions">
+          <a class="home-button primary" href="/biblical-caution-county-seat-reclaimed">Read the article</a>
+          <a class="home-button secondary" href="/articles">All articles</a>
+        </div>
+      </article>
     </section>
   </main>
+  <footer class="home-footer">
+    <div class="home-footer-inner">
+      <div>
+        <h2>County Seat Reclaimed Watch</h2>
+        <p>Independent biblical examination of County Seat Reclaimed Ministries in Jefferson, Ohio. This website is not affiliated with the ministry.</p>
+      </div>
+      <div>
+        <h2>Explore &amp; contact</h2>
+        <nav class="home-footer-links" aria-label="Footer navigation">
+          <a href="/">Home</a><a href="/articles">Articles</a><a href="/how-can-you-be-made-right-with-god">Can I be saved?</a><a href="/contact">Contact</a>
+        </nav>
+        <p>Contact: <a href="mailto:rustywolverine@gmail.com">rustywolverine@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
 </body>
-
 </html>
